@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hills You Don’t Need to Climb | Aruna's Stuff</title>
+
+    <!-- Social preview -->
+    <meta property="og:title" content="The Hills You Don’t Need to Climb">
+    <meta property="og:description" content="finding the flatter path">
+    <meta property="og:image" content="https://arunaaa.com/img/IMG_1751.webp">
+    <meta property="og:url" content="https://arunaaa.com/writing/the-hills-you-dont-need-to-climb.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Globe emoji favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&family=Zen+Kurenaido&family=ZCOOL+XiaoWei&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .hills-main { padding: 0; }
+
+        .blog-article {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 6rem 1.5rem 4rem;
+        }
+
+        .blog-title {
+            font-family: 'Caveat', cursive;
+            font-size: clamp(2.2rem, 6vw, 3.5rem);
+            font-weight: 600;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .blog-subtitle {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            font-style: italic;
+        }
+
+        .blog-content {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: var(--text-color);
+        }
+
+        .blog-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .blog-content h2 {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin: 2.5rem 0 1rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px dashed var(--accent-color);
+            display: inline-block;
+        }
+
+        .blog-content .definition-block {
+            background: var(--card-bg);
+            border-left: 4px solid var(--accent-color);
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        .closing-note {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px dashed var(--text-muted);
+            text-align: center;
+            font-size: 1.3rem;
+        }
+
+        .back-to-blog {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Patrick Hand', cursive;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: transform 0.2s ease;
+        }
+
+        .back-to-blog:hover {
+            transform: translateX(-4px);
+        }
+
+        @media (max-width: 600px) {
+            .blog-article {
+                padding: 6.5rem 1rem 3rem;
+            }
+
+            .blog-content {
+                font-size: 1.15rem;
+            }
+        }
+        .hill-illustration { margin: 2.5rem 0; }
+        .hill-illustration svg { display: block; width: 100%; height: auto; }
+        .hill-illustration figcaption { text-align: center; color: var(--text-secondary); font-size: 1rem; font-style: italic; }
+        .hill-illustration text { font-family: 'Patrick Hand', cursive; fill: var(--text-color); font-size: 28px; }
+        .hill-illustration .terrain { fill: var(--card-bg); stroke: var(--text-muted); stroke-width: 3; stroke-linejoin: round; }
+        .hill-illustration .path { fill: none; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 8 8; }
+        .hill-illustration .path--me { stroke: #4b9cf5; }
+        .hill-illustration .path--shashank { stroke: #38a969; }
+        .hill-illustration .court { fill: var(--bg-color); stroke: var(--text-color); stroke-width: 2; }
+    </style>
+</head>
+<body>
+    <div class="graph-paper"></div>
+
+    <header>
+        <nav>
+            <div class="nav-signature">
+                <a href="../index.html" class="nav-home-link">
+                    <span class="by-text">from:</span>
+                    <span class="signature-name">Aruna</span>
+                </a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay">
+        <nav class="menu-content">
+            <a href="../photography.html" class="menu-link">Photography</a>
+            <a href="../writing/" class="menu-link">Blog</a>
+            <a href="../research.html" class="menu-link">Research</a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <span class="theme-label">Theme</span>
+            </button>
+        </nav>
+    </div>
+
+    <main class="hills-main">
+        <article class="blog-article">
+            <a href="./" class="back-to-blog">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+                back to blog
+            </a>
+
+            <h1 class="blog-title">The Hills You Don’t Need to Climb</h1>
+            <p class="blog-subtitle">finding the flatter path</p>
+
+            <div class="blog-content">
+                <p>When I first moved to San Francisco, my friend Krish, Shashank, and I planned a day to play tennis on Potrero Hill. My plan was to speed over to the courts on my trusty e-bike. But as I rode closer toward the park, the ride suddenly got steep. By the time I was just 5 minutes away, I was looking up at concrete mountain. Potrero Hill WAS NOT A HILL. THIS SHIT WAS MT.EVEREST. I stayed on that bike for exactly 5 seconds before gravity took over.</p>
+                <p>But there was no way this hill was going to make me late for tennis. I ditched by bike, slung my racket bag over my shoulder, and reached the summit as fast as I could, wheezing as I reached the top.</p>
+                <p>But then Krish and Shashank arrived minutes later. I was ready to celebrate their summit but to my disappointment, they seemed completely unscathed by the climb up. (Wtf, Am I that unfit?)</p>
+                <p>Refusing to admit it must be my inadequate cardio, I did not mention the climb to them and we started a rally session.</p>
+                <p>As it got darker, Shashank decided to call an Uber and we walked from an adjacent exit as I began to walk toward my e-bike at the bottom of the hill, I noticed the walk toward the street was nearly flat.</p>
+                <p>WTF. I got cooked on a hill for no reason. I just had taken the most steep side of the Potrero Mountain.</p>
+                <figure class="hill-illustration">
+                    <svg viewBox="0 0 680 330" role="img" aria-labelledby="hill-title hill-desc">
+                        <title id="hill-title">Two paths to the tennis court</title>
+                        <desc id="hill-desc">A steep path climbs over a mountain to a tennis court, while Shashank's flatter path approaches the court from the other side.</desc>
+                        <path class="terrain" d="M20 270 L115 257 L265 65 L365 190 L430 210 L660 210 L660 270 Z" />
+                        <path class="path path--me" d="M55 265 C105 260 155 206 190 165 S240 93 265 76 C300 105 332 163 399 205" />
+                        <path class="path path--shashank" d="M640 241 C590 241 550 238 520 230 S500 216 488 207" />
+                        <path class="court" d="M410 188 L482 188 L493 210 L399 210 Z M446 188 L446 210 M405 198 L488 198" />
+                        <text x="35" y="309">me</text>
+                        <text x="386" y="166">tennis court</text>
+                        <text x="535" y="292">Shashank</text>
+                    </svg>
+                    <figcaption>Two ways to tennis on Potrero Mountain.</figcaption>
+                </figure>
+                <p>Much of my undergraduate years, I spent climbing a Potrero Hill.</p>
+                <p>Ask the janitors in the CS building at the University of Washington. They would have told you there was always a girl in the lab in the way of their vacuuming schedule at the crack of dawn.</p>
+                <p>I had so much pride in “working hard” that I often failed to consider that I was climbing the steeper side of the hill. A sleepless night to finish a problem set, a long gym session to see results, running a large number of experiments to impress an advisor. I identified with struggling for long periods of time rather than question the alternative path.</p>
+                <p>If I witnessed those experiencing the same outcomes but with ease, I assumed they had taken some path that I could not. Perhaps they are just more intelligent or can perform tasks faster.</p>
+                <p>But all along, the flatter path did exist. Here’s how I found it.</p>
+                <h2>1. Flatten the Initial Target</h2>
+                <p>Sometimes when I want to accomplish big things, I would assume that big thing was the first goal to put into view: I want to win a cool award, I want to build a massive company, I want to be famous, etc.</p>
+                <p>But the more daunting these goals became, the heavier the work became, now holding the pressure of producing work that would align with my massive goal.</p>
+                <p>But when I flattened my target to something smaller, work felt far lighter: finish a draft and share it with someone, work on a project for 4 weeks, post a video that gets 10k likes.</p>
+                <p>While the larger goal still existed, the smaller goals were my priority and far lower stake.</p>
+                <h2>2. Intrinsic Fuel</h2>
+                <p>Before, I would be motivated by extrinsic factors like appeasing an advisor (I would do literally ANYTHING to be glazed by my advisor)</p>
+                <p>But when I moved my motivation toward something more intrinsic like run experiments that I find interesting and that answer my personal curiosities, the output changed completely.</p>
+                <p>Experiments flowed without much thought of how my advisor would scrutinize it. And when were inevitably scrutinized, I would not internalize the feedback nearly as much because I had accomplished experiments for my own intrinsic motivators.</p>
+                <h2>3. Health Heiatus</h2>
+                <p>Above all, I was ready to kick any goal to the curb in the short run to ensure I got enough sleep, ate the right food, socialized, and exercised my body.</p>
+                <p>When my mind was sharp, I could speed run work with far greater efficiency. I had not prioritized these extensively before and had little idea of the productivity I was missing out on.</p>
+                <h2>Flatter is not flat</h2>
+                <p>This is not to say all things should be accomplished in complete ease.</p>
+                <p>Most things worth doing will have some level of friction and difficulty.</p>
+                <p>But an informed perspective can keep you on the look out for the flatter path and a shift in the thinking that can reduce your overall output of suffering significantly.</p>
+                <p class="closing-note">Which is why I now ask: Is this a hill I need to climb?</p>
+            </div>
+        </article>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>
