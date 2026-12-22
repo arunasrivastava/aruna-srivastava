@@ -1181,7 +1181,7 @@ main {
 
 .photo-gallery {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     grid-auto-rows: 1px;
     grid-auto-flow: dense;
     column-gap: 2rem;
@@ -1191,7 +1191,7 @@ main {
 
 .photo-item {
     display: block;
-    grid-column: span 2;
+    grid-column: span 4;
     align-self: start;
     padding-bottom: 2.5rem;
     position: relative;
@@ -1200,12 +1200,21 @@ main {
 }
 
 .photo-item.photo-featured {
-    grid-column: span 4;
+    grid-column: span 8;
 }
 
 .photo-item.photo-favorite {
-    grid-column: span 3;
+    grid-column: span 6;
 }
+
+.photo-item.photo-portrait {
+    grid-column: span 5;
+}
+
+.photo-item.photo-father-son {
+    grid-column: span 7;
+}
+
 
 .photo-caption {
     margin: 0.8rem 0 0;
@@ -1626,7 +1635,9 @@ a.photo-item:hover::after {
 
     .photo-item,
     .photo-item.photo-featured,
-    .photo-item.photo-favorite {
+    .photo-item.photo-favorite,
+    .photo-item.photo-portrait,
+    .photo-item.photo-father-son {
         grid-column: span 1;
         padding-bottom: 2rem;
     }
