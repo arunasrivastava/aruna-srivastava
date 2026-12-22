@@ -1216,6 +1216,24 @@ main {
 }
 
 
+.photo-quote blockquote {
+    margin: 0;
+    padding: 1.5rem 0.5rem;
+    color: var(--text-secondary);
+    font-family: 'Patrick Hand', cursive;
+}
+
+.photo-quote p {
+    margin: 0 0 0.75rem;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.photo-quote cite {
+    font-size: 0.9rem;
+    font-style: normal;
+}
+
 .photo-caption {
     margin: 0.8rem 0 0;
     font-family: 'Patrick Hand', cursive;
@@ -1629,8 +1647,8 @@ a.photo-item:hover::after {
     }
 
     .photo-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 1.5rem;
+        grid-template-columns: minmax(0, 1fr);
+        column-gap: 0;
     }
 
     .photo-item,
@@ -1639,7 +1657,11 @@ a.photo-item:hover::after {
     .photo-item.photo-portrait,
     .photo-item.photo-father-son {
         grid-column: span 1;
-        padding-bottom: 2rem;
+        padding-bottom: 0.75rem;
+    }
+
+    .photo-quote {
+        display: none;
     }
 
     .view-all-link {
