@@ -186,6 +186,20 @@ document.addEventListener('visibilitychange', () => {
     updateCarousel();
 })();
 
+// Size the gallery rows to each photo and its optional caption.
+(function() {
+    const gallery = document.querySelector('.photo-gallery');
+    if (!gallery) return;
+
+    const resizePhoto = photo => {
+        photo.style.gridRowEnd = `span ${Math.ceil(photo.getBoundingClientRect().height)}`;
+    };
+    const observer = new ResizeObserver(entries => {
+        entries.forEach(entry => resizePhoto(entry.target));
+    });
+    gallery.querySelectorAll('.photo-item').forEach(photo => observer.observe(photo));
+})();
+
 // Photo Gallery Shuffle
 (function() {
     const shuffleBtn = document.getElementById('shuffleBtn');

@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&family=Zen+Kurenaido&family=ZCOOL+XiaoWei&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=gallery2">
 </head>
 <body>
     <div class="graph-paper"></div>
@@ -81,19 +81,77 @@
             </div>
             <h3 class="section-subtitle">A bit of my photography and the stories they capture...</h3>
             <div class="photo-gallery">
-                <div class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Cefalù, Italy</span>
-                    </div>
-                    <img src="img/cefalu-arch.webp" alt="A view of the waterfront through a stone arch in Cefalù" width="1067" height="1600" loading="lazy" decoding="async">
-                </div>
-                <a href="blog/cascais-portugal.html" class="photo-item">
+                <a href="blog/cascais-portugal.html" class="photo-item photo-featured">
                     <div class="photo-pin">
                         <span class="pin"></span>
                         <span class="photo-location">Cascais, Portugal</span>
                     </div>
                     <img src="img/cascais-ocean.webp" alt="A man standing on rocks above the ocean in Cascais" width="1600" height="1067" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </a>
+                <a href="blog/hanoi-temple-vietnam.html" class="photo-item photo-featured">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Hanoi, Vietnam</span>
+                    </div>
+                    <img src="img/hanoi-temple.webp" alt="Travel photo" width="1333" height="2000" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </a>
+                <div class="photo-item photo-featured">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Cascais, Portugal</span>
+                    </div>
+                    <img src="img/cascais-father-son.webp" alt="A boy on his father's shoulders by the sea in Cascais" width="1600" height="1067" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </div>
+                <a href="blog/nara-japan.html" class="photo-item photo-favorite">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Nara, Japan</span>
+                    </div>
+                    <img src="img/daikon.webp" alt="Travel photo" width="1066" height="1600" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </a>
+                <a href="blog/yoshino-japan.html" class="photo-item photo-favorite">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Yoshino, Japan</span>
+                    </div>
+                    <img src="img/IMG_7101 2.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </a>
+                <a href="blog/vientiane-laos.html" class="photo-item photo-favorite">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Vientiane, Laos</span>
+                    </div>
+                    <img src="img/vientiane-patuxai.webp" alt="Travel photo" width="1333" height="2000" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </a>
+                <a href="blog/taipei-taiwan.html" class="photo-item photo-favorite">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Taipei City, Taiwan</span>
+                    </div>
+                    <img src="img/IMG_1727_Original.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </a>
+                <div class="photo-item photo-favorite">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Cefalù, Italy</span>
+                    </div>
+                    <img src="img/cefalu-arch.webp" alt="A view of the waterfront through a stone arch in Cefalù" width="1067" height="1600" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
+                </div>
+                <a href="blog/kamakura-japan.html" class="photo-item photo-favorite">
+                    <div class="photo-pin">
+                        <span class="pin"></span>
+                        <span class="photo-location">Kamakura, Japan</span>
+                    </div>
+                    <img src="img/kamakura.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <div class="photo-item">
                     <div class="photo-pin">
@@ -101,13 +159,7 @@
                         <span class="photo-location">Cefalù, Italy</span>
                     </div>
                     <img src="img/cefalu-street.webp" alt="A street in Cefalù framed by buildings and a rocky hillside" width="1067" height="1601" loading="lazy" decoding="async">
-                </div>
-                <div class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Cascais, Portugal</span>
-                    </div>
-                    <img src="img/cascais-father-son.webp" alt="A boy on his father's shoulders by the sea in Cascais" width="1600" height="1067" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </div>
                 <div class="photo-item">
                     <div class="photo-pin">
@@ -115,6 +167,7 @@
                         <span class="photo-location">Cefalù, Italy</span>
                     </div>
                     <img src="img/cefalu-boats.webp" alt="Boys gathered among boats in Cefalù" width="1600" height="1067" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </div>
                 <a href="blog/budapest-hungary.html" class="photo-item">
                     <div class="photo-pin">
@@ -122,6 +175,7 @@
                         <span class="photo-location">Budapest, Hungary</span>
                     </div>
                     <img src="img/budapest-church.webp" alt="Visitors admiring the gilded altar and painted vaulted ceiling of a church in Budapest" width="1334" height="2000" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/sydney-australia.html" class="photo-item">
                     <div class="photo-pin">
@@ -129,13 +183,7 @@
                         <span class="photo-location">Sydney, Australia</span>
                     </div>
                     <img src="img/sydney-chinatown.webp" alt="Spider-Man dancing beside a tram in Sydney's Chinatown at night" width="2000" height="1334" loading="lazy" decoding="async">
-                </a>
-                <a href="blog/hanoi-temple-vietnam.html" class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Hanoi, Vietnam</span>
-                    </div>
-                    <img src="img/hanoi-temple.webp" alt="Travel photo" width="1333" height="2000" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/seattle-washington.html" class="photo-item">
                     <div class="photo-pin">
@@ -143,13 +191,7 @@
                         <span class="photo-location">Seattle, Washington</span>
                     </div>
                     <img src="img/seattle-1.webp" alt="Seattle skyline" width="3453" height="5180" loading="lazy" decoding="async">
-                </a>
-                <a href="blog/nara-japan.html" class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Nara, Japan</span>
-                    </div>
-                    <img src="img/daikon.webp" alt="Travel photo" width="1066" height="1600" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/jioufen-taiwan.html" class="photo-item">
                     <div class="photo-pin">
@@ -157,13 +199,7 @@
                         <span class="photo-location">Jioufen, Taiwan</span>
                     </div>
                     <img src="img/IMG_1751.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
-                </a>
-                <a href="blog/taipei-taiwan.html" class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Taipei City, Taiwan</span>
-                    </div>
-                    <img src="img/IMG_1727_Original.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/scottish-highlands.html" class="photo-item">
                     <div class="photo-pin">
@@ -171,6 +207,7 @@
                         <span class="photo-location">Scottish Highlands, UK</span>
                     </div>
                     <img src="img/IMG_6499.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/tokyo-japan.html" class="photo-item">
                     <div class="photo-pin">
@@ -178,6 +215,7 @@
                         <span class="photo-location">Tokyo, Japan</span>
                     </div>
                     <img src="img/IMG_7342.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/okinawa-japan.html" class="photo-item">
                     <div class="photo-pin">
@@ -185,6 +223,7 @@
                         <span class="photo-location">Okinawa, Japan</span>
                     </div>
                     <img src="img/IMG_7433.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/delft-netherlands.html" class="photo-item">
                     <div class="photo-pin">
@@ -192,6 +231,7 @@
                         <span class="photo-location">Delft, Netherlands</span>
                     </div>
                     <img src="img/IMG_6579.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/awaji-island-japan.html" class="photo-item">
                     <div class="photo-pin">
@@ -199,6 +239,7 @@
                         <span class="photo-location">Awaji Island, Japan</span>
                     </div>
                     <img src="img/IMG_7010.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/rotterdam-netherlands.html" class="photo-item">
                     <div class="photo-pin">
@@ -206,13 +247,7 @@
                         <span class="photo-location">Rotterdam, Netherlands</span>
                     </div>
                     <img src="img/IMG_6608.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
-                </a>
-                <a href="blog/yoshino-japan.html" class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Yoshino, Japan</span>
-                    </div>
-                    <img src="img/IMG_7101 2.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/uji-japan.html" class="photo-item">
                     <div class="photo-pin">
@@ -220,6 +255,7 @@
                         <span class="photo-location">Uji, Japan</span>
                     </div>
                     <img src="img/IMG_7202.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/malacca-malaysia.html" class="photo-item">
                     <div class="photo-pin">
@@ -227,6 +263,7 @@
                         <span class="photo-location">Malacca, Malaysia</span>
                     </div>
                     <img src="img/malacca (1).webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/costa-rica.html" class="photo-item">
                     <div class="photo-pin">
@@ -234,6 +271,7 @@
                         <span class="photo-location">La Fortuna, Costa Rica</span>
                     </div>
                     <img src="img/costarica_leaf.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/reims-france.html" class="photo-item">
                     <div class="photo-pin">
@@ -241,6 +279,7 @@
                         <span class="photo-location">Reims, France</span>
                     </div>
                     <img src="img/IMG_4043.webp" alt="Travel photo" width="1600" height="2400" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/paris-france.html" class="photo-item">
                     <div class="photo-pin">
@@ -248,13 +287,7 @@
                         <span class="photo-location">Paris, France</span>
                     </div>
                     <img src="img/paris.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
-                </a>
-                <a href="blog/kamakura-japan.html" class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Kamakura, Japan</span>
-                    </div>
-                    <img src="img/kamakura.webp" alt="Travel photo" width="1600" height="1066" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/yogyakarta-indonesia.html" class="photo-item">
                     <div class="photo-pin">
@@ -262,6 +295,7 @@
                         <span class="photo-location">Yogyakarta, Indonesia</span>
                     </div>
                     <img src="img/farmer-yogya.webp" alt="Travel photo" width="3000" height="2001" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/bali-indonesia.html" class="photo-item">
                     <div class="photo-pin">
@@ -269,6 +303,7 @@
                         <span class="photo-location">Bali, Indonesia</span>
                     </div>
                     <img src="img/indonesia-bali.webp" alt="Travel photo" width="3000" height="2000" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/singapore.html" class="photo-item">
                     <div class="photo-pin">
@@ -276,6 +311,7 @@
                         <span class="photo-location">Singapore</span>
                     </div>
                     <img src="img/singapore-lv.webp" alt="Travel photo" width="2000" height="1333" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
                 <a href="blog/hanoi-night-market-vietnam.html" class="photo-item">
                     <div class="photo-pin">
@@ -283,13 +319,7 @@
                         <span class="photo-location">Hanoi, Vietnam</span>
                     </div>
                     <img src="img/hanoi-night-market.webp" alt="Travel photo" width="2000" height="1333" loading="lazy" decoding="async">
-                </a>
-                <a href="blog/vientiane-laos.html" class="photo-item">
-                    <div class="photo-pin">
-                        <span class="pin"></span>
-                        <span class="photo-location">Vientiane, Laos</span>
-                    </div>
-                    <img src="img/vientiane-patuxai.webp" alt="Travel photo" width="1333" height="2000" loading="lazy" decoding="async">
+                    <p class="photo-caption"></p>
                 </a>
             </div>
         </section>
@@ -305,6 +335,6 @@
         </section>
     </main>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=gallery2"></script>
 </body>
 </html>
