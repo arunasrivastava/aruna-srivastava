@@ -1195,6 +1195,10 @@ main {
     cursor: pointer;
 }
 
+div.photo-item {
+    cursor: default;
+}
+
 .photo-pin {
     display: flex;
     align-items: center;
@@ -1275,7 +1279,7 @@ main {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
-.photo-item::after {
+a.photo-item::after {
     content: 'read story';
     position: absolute;
     bottom: 1rem;
@@ -1292,7 +1296,7 @@ main {
     pointer-events: none;
 }
 
-.photo-item:hover::after {
+a.photo-item:hover::after {
     opacity: 1;
     transform: translateY(0);
 }
